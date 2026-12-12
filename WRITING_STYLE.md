@@ -164,7 +164,7 @@ Sam is an EM who thinks in systems. When writing about technical topics:
 - "If you're [audience], [advice]" closer pattern
 - "Great question!", "Absolutely!" — with the exclamation point and hype. (The flat "Great question." is real — see above.)
 - Generic inspirational wrap-up sentences
-- "Hey" as an email opener — his real default is "Hi [Name]," or no greeting at all
+- "Hey" as the default email opener - his real default is "Hi [Name]," or no greeting at all ("Hey [Name]," only now and then on a short friendly note)
 - Manufactured typos in Slack, or lowercase forced onto longer structured messages (quick replies really are lowercase; his fuller posts are clean and mixed-case)
 
 ## Editing Instincts
