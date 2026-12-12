@@ -136,9 +136,9 @@ Sam is an EM who thinks in systems. When writing about technical topics:
 - "can do async" / "we can just do async" as the easy alternative to a live chat
 - "FYI - " to open a heads-up post in a channel, followed by the news in one or two plain sentences. Same family as "FYI to this group -", "Heads up that..." and "Quick note -"
 - Review asks lead with the ask and the count in one plain line, then one line per PR (`<link> - what it does`): "need reviews on 5 small fixes", "Could use reviews on these four PRs.", "Want a gut check on an approach in this PR - <link>"
-- "happy to..." for an offer, often paired with "just ping me": "happy to help throughout the day. just ping me", "im happy to add you to the invite!", "ok happy to"
-- Review asks lead with the ask and the count in one plain line, then one line per PR (`<link> - what it does`): "need reviews on 5 small fixes", "Could use reviews on these four PRs.", "Want a gut check on an approach in this PR - <link>"
 - Closing the loop on something he raised in a meeting: the link plus "this is the [thing] i mentioned in standup": "CC: [teammate] this is the sheet i mentioned in standup", "[teammate] FYI ^ what i mentioned in standup"
+- "happy to..." for an offer, often paired with "just ping me": "happy to help throughout the day. just ping me", "im happy to add you to the invite!", "ok happy to"
+- "i.e." to pin down the concrete case he means, often inside a parenthetical: "(i.e. [the specific case])"
 - Quotes around a label, a status or someone else's phrase, instead of bold or code formatting: "marked as “in Review”", "set up as “testers”"
 - A single "…" for a wry or loaded beat in casual messages, at most one per message: "… this is wild"
 - "Highly recommend" as its own short line (LinkedIn)
