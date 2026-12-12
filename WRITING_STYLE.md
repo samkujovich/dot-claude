@@ -45,7 +45,7 @@ Warm but efficient. Should feel like it came from a real person with a relations
 - Over-express enthusiasm ("I'm SO excited about this opportunity!")
 - Add redundant phrasing — pick one way to say it
 - Use long-form sign-offs ("Best regards", "Warm regards", "Kind regards")
-- Use "Hey" as an email opener — save that register for Slack
+- Default to "Hey" as an email opener. "Hi [Name]," is the norm; "Hey" is an occasional friendly exception
 
 **Direct ownership when something goes wrong:**
 
