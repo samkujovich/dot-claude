@@ -72,6 +72,8 @@ The most casual channel — closer to texting than email.
 - Name the edge of what he knows plainly and point at who knows more, instead of hedging every sentence: *"Starting to get into territory that im less familiar with so please review!"*, *"This is just my understanding though - I imagine [teammate] and [teammate] know more than I"*, *"am i crazy? They show up as opened on my end!"*
 - Own a slip in one short line, same as in email, with no excuse padding, then move on: *"I merged something about 2 minutes before that message. Apologies on that"*, *"Sorry to put you in the position!"*.
 - Running late or missing a meeting is one or two plain lines: what's happening, when he'll be there, and the real reason in a parenthetical or hyphen aside if there is one, personal ones included: *"Running about 5 min behind schedule. (Helping get the kids down for a nap for a second)"*, *"Have to miss standup - will see folks at the review"*, *"just finished with [teammate] - if you have time great, if not, can chat tomorrow"*.
+- Handing off or steering work is one plain line: an @mention plus "can you..." or "lets...", sometimes with a short pointer to where to start: *"[teammate] can you take this on? There should be lots of examples of adding to [the catalog] to reference"*, *"lets run [the review bot] on it now to confirm"*, *"[teammate] can you get new updated screenshots"*. No "When you get a chance, would you mind..." padding.
+- When someone lays out numbered options, he answers by the number and gives the reason in a few words: *"lets do 2 - we have a pattern, lets use it"*, *"Yes on 2. I'll set those up."*. Assignments reuse the same numbers: *"for 1) i can work with [teammate] on this"*.
 
 **Don't:**
 
